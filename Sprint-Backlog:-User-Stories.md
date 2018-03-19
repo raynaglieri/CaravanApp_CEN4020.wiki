@@ -11,7 +11,8 @@
 * Being a group leader, I can view the current followers of my party and invite existing users to my party so that they may participate in the journey I have created.
 1. Integrate: Inbox functionality via Firebase for invite-receiving users.
 2. Implement: Response mechanism for the receiver to respond and be added to the pool of party followers.
-3. Design: Lobby interface for followers to interact. Management interface for leader to manage party.
+3. Design: Lobby interface for followers to interact via Firebase chat system. Management interface for leader to manage party.
 4. Add functionality to add/remove users to the party via party key (as leader)
 5. Add lobby-based functionality to see who is in the party (for both leader and follower)
 6. Add chat functionality for user's in party lobby
+7. Deploy: Tests that ensure non-duplicates of a user in a party, as well as tests that ensure followers have only one active lobby at a time, which effectively allows users to only be a part of one launched journey at a time.
