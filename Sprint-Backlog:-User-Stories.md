@@ -6,8 +6,12 @@
 3. Visually update Google Map (refresh) in realtime (upon location change) on a per-user basis for all participants to monitor.
 4. Design: UI with XML that effectively communicates this to users, using a Map View, Location Markers, and User graphical icons.
 5. Deploy: Tests that check user-respective Latitude and Longitude positions, in order to ensure that the locations are being updated effectively on a user-to-user basis. This can be done by creating dummy Lat/Long positions that constantly update at random.
-## Group leader
-1.Added functionality to add other users to the party
-2. Added functionality to see who is in the party 
-## Trip Follower
-3. Ability for followers of a trip to track a trip that they are not taking
+
+## Party Leader, Party Follower
+* Being a group leader, I can view the current followers of my party and invite existing users to my party so that they may participate in the journey I have created.
+1. Integrate: Inbox functionality via Firebase for invite-receiving users.
+2. Implement: Response mechanism for the receiver to respond and be added to the pool of party followers.
+3. Design: Lobby interface for followers to interact. Management interface for leader to manage party.
+4. Add functionality to add/remove users to the party via party key (as leader)
+5. Add lobby-based functionality to see who is in the party (for both leader and follower)
+6. Add chat functionality for user's in party lobby
