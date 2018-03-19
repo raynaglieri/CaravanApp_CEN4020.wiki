@@ -9,5 +9,5 @@
 ## Group leader
 1.Added functionality to add other users to the party
 2. Added functionality to see who is in the party 
-##Trip Follower
+## Trip Follower
 3. Ability for followers of a trip to track a trip that they are not taking
