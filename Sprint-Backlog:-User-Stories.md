@@ -16,3 +16,5 @@
 5. Add lobby-based functionality to see who is in the party (for both leader and follower)
 6. Add chat functionality for user's in party lobby
 7. Deploy: Tests that ensure non-duplicates of a user in a party, as well as tests that ensure followers have only one active lobby at a time, which effectively allows users to only be a part of one launched journey at a time.
+8. As a member of a travel group, I want to see the start and stop locations on the map. 
+9. If we take any detours, I would like to see the pins on the map as well. 
