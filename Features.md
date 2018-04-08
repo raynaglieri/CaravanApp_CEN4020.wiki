@@ -16,4 +16,7 @@
 - A party member's location is viewable to all other party members with the Google Places API on the Google Maps interface.
 - Stop request markers for rest stops, gas stations, and restaurants will appear on the map with the Google Places API on the Google Maps interface. 
 - Allows followers to enter a journey that has been launched
+## User Interface
+- On the login screen, there are register and login buttons 
+- On the welcome screen, there are option to start a party, join a party
 
