@@ -18,5 +18,6 @@
 - Allows followers to enter a journey that has been launched
 ## User Interface
 - On the login screen, there are register and login buttons 
-- On the welcome screen, there are option to start a party, join a party
+- On the welcome screen, there are option to start a party, join a party, view the followed parties, leave a party and more.
+- There buttons to suggest food stops, gas stops, and rest stops. When you click the icon, you can enter a location using the google location search function. When a choice is made, the pin will show up on map. 
 
