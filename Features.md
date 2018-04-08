@@ -7,7 +7,6 @@
 - A user may view the party lobbies which they are following (as a follower) 
 - Leaders may invite users to a party that they have created by providing a username. Upon verification of the provided username in Firebase, the invitee will receive a notification in their inbox.
 - Users may join existing parties (as a follower) by providing the application a party key and party password.
-- A party leader can add other users to a party.
 ## Launch a Journey
 - Select start location  
 - Select destination
