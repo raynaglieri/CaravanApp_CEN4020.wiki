@@ -7,5 +7,4 @@ This unit test is designed to verify valid login information to be stored within
 ## 2. Login Activity Test: 
 If user login data is found, grant access to the applications Main Activity.
 
-### TODO:
-* Main Activity Test: If user login was successful, a welcome message will be posted.
+## 3. Main Activity Test: If user login was successful, a welcome message will be posted.
